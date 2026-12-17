@@ -18,7 +18,9 @@ FFC creates one later as the work order to build the website.
 - Your organization's **Facebook Page** and **LinkedIn Page** URLs (required)
 - A **Terms of Service certification** (https://ffcadmin.org/terms-of-service/,
   Section 18)
-- A **US-based attestation**
+- A **US-based attestation** — submit the form yourself, from the US, on a US
+  internet connection with **any VPN switched off**. FFC's fraud screening holds
+  applications from outside the US or behind a VPN.
 - Questions about how you use **AI**
 - **Board contacts** — President/Chair, Secretary, Treasurer (optionally Vice
   Chair, Member-at-Large). Pre-501(c)(3): your **planned** board.
@@ -45,7 +47,6 @@ these before starting the form, ideally scanned into your cloud storage.
 - High-resolution logo files; brand guidelines (if any)
 
 **501(c)(3) track only**
-- IRS 501(c)(3) determination letter
 - Most recent Form 990
 - Financial statements (past 2 years)
 - Annual report and strategic plan (if available)
@@ -65,9 +66,10 @@ that are clearly moving forward.
 1. **Charity application approved.** FFC runs its validation checks: Candid status,
    your LinkedIn and Facebook Pages, board members' LinkedIn profiles, and more. On
    the 501(c)(3) track this includes a **Candid Gold seal** (Bronze → Silver → Gold;
-   Gold needs your latest Form 990, and FFC also asks for your board roster and IRS
-   letter on your Candid profile). Pre-501(c)(3) organizations defer the Candid
-   steps until recognized.
+   Gold needs your latest Form 990, and FFC also asks for your board roster on your
+   Candid profile). FFC confirms IRS status itself by looking you up by EIN, so you
+   don't send an IRS letter. Pre-501(c)(3) organizations defer the Candid steps
+   until recognized.
 2. **Website application approved** — a separate order in the same portal, which
    requires Gate 1.
 3. **Website built and validated** on a free preview address like

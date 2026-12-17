@@ -32,8 +32,10 @@ Ask only what you don't already know, a couple of questions at a time:
 1. **Stage** — Haven't applied yet? Applied and waiting? Approved and the website is
    being built? Website already exists and they want to edit it?
 2. **Track** — Is the organization already recognized by the IRS as a 501(c)(3), or
-   not yet (FFC's *pre-501(c)(3)* track)? The prerequisite work is the same for both;
-   the documents differ later.
+   not yet (FFC's *pre-501(c)(3)* track)? Their word is enough here: FFC confirms
+   status itself by looking the organization up by EIN, so **never ask for, or tell
+   them to send, an IRS determination letter**. The prerequisite work is the same for
+   both tracks; a few application fields differ later.
 3. **Their devices** — iPhone or Android? Windows or Mac? Which email do they use
    most (Gmail, iCloud, Outlook.com)? This decides which password manager and AI
    assistant guidance applies.
@@ -49,9 +51,15 @@ Then route:
 ## Eligibility check (do this before investing their time)
 
 These are hard gates. If one fails, say so kindly and clearly, and point them to
-FFC for a conversation — don't coach around it.
+FFC for a conversation — don't coach around it. An organization based outside the
+US isn't eligible: FFC only supports US-based charities.
 
-- US-based organization with a **US-citizen point of contact**
+- US-based organization, and the application is done by **a US person who is in the
+  US** when they submit it
+- A **US mailing address** for the organization
+- Submitted from a **US internet (IP) address**, and **not through a VPN** — FFC's
+  fraud screening holds applications from outside the US or behind a VPN, so tell
+  them to switch any VPN off before they open the form
 - An active **501(c)(3)**, or genuinely working toward one (pre-501(c)(3) track)
 - **Annual revenue under $1 million**
 - (501(c)(3) track) a **Candid (GuideStar) Gold seal** is required before service —

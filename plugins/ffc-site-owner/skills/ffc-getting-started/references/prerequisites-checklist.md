@@ -58,8 +58,9 @@ software and gives you the channel FFC uses to help you live.
 6. **Calendar app** (Google Calendar or Outlook) and **documents app** (Word or
    Google Docs).
 7. **Cloud storage + scanning** — Google Drive or OneDrive, and a way to scan
-   documents (a phone scanning app is fine). Scan the IRS letter and formation papers
-   into it. Guide: `cloud-storage-scanning`
+   documents (a phone scanning app is fine). Scan your formation papers and board
+   documents into it. FFC doesn't need your IRS letter — it confirms 501(c)(3) status
+   itself by EIN. Guide: `cloud-storage-scanning`
 
 ## Group C — Your email & recovery
 
@@ -183,7 +184,8 @@ Organization Pages
 - [ ] Facebook Page, with a backup admin
 
 Governance & eligibility
-- [ ] US-based, US-citizen point of contact
+- [ ] US-based, and a US person in the US will submit the application
+- [ ] Will apply from a US internet connection with any VPN switched off
 - [ ] At least two accountable people
 - [ ] Read and accepted the FFC Terms of Service (full-stack commitment, credit FFC)
 - [ ] Track chosen (501(c)(3) or pre-501(c)(3)) and documents gathered
