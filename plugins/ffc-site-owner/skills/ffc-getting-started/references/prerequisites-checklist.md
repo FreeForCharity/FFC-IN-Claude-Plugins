@@ -97,6 +97,30 @@ organization's presence is built on top of these later.
 | Candid | The nonprofit registry; use it to find comparable charities (Group F). | `candid` |
 | Taproot | Skills-based / pro-bono volunteering marketplace. | `taproot` |
 
+### Setting up GitHub, step by step
+
+GitHub is required — it's how their website gets built and how they'll approve
+changes to it — and the application asks for the website maintainer's username.
+Many applicants have never used it, so walk them through it one step at a time
+(guide: `github-account`):
+
+1. Go to github.com and sign up for the **free** plan. Nothing here costs money.
+2. Use **their own email address that they check** — the invitation to the
+   website's repository arrives there later. Not the organization's starting
+   address from Group C.
+3. Choose a **real-name username** (e.g. `JaneSmith`), never a charity name or
+   nickname. They'll keep it across every charity and role.
+4. Confirm the email address from the message GitHub sends.
+5. Turn on **two-factor authentication** with the authenticator app from Group B
+   (guide: `multi-factor-authentication`), and save the **recovery codes** in the
+   password manager.
+6. Have them write down their **username exactly** — it goes on the application
+   as the website maintainer. Once FFC approves the application, the repository
+   invitation goes to that username and **expires after 7 days**.
+
+Don't create the account for them or sign in on their behalf; they finish it
+themselves, like every prerequisite.
+
 ## Group E — Skills, AI & time
 
 - **Basic digital literacy** — opening sites, filling forms, scanning a QR code,
@@ -191,7 +215,7 @@ Security (per person)
 - [ ] Browser password manager (Chrome→Google or Edge→Microsoft)
 
 My personal accounts (real name, MFA on)
-- [ ] GitHub
+- [ ] GitHub, with two-factor authentication on and recovery codes saved
 - [ ] LinkedIn — and every board / planned-board member has one
 - [ ] Facebook
 - [ ] Canva

@@ -1,6 +1,6 @@
 ---
 name: ffc-getting-started
-description: Personal onboarding coach for Free For Charity (FFC). Walks a charity founder or volunteer through every prerequisite for the FFC application — phone and computer requirements, Google and Microsoft Authenticator, password manager, Teams, personal GitHub/LinkedIn/Facebook/Canva/Candid/Idealist/Taproot accounts, the organization's recoverable Gmail or Outlook.com address for its email track, the organization's LinkedIn and Facebook Pages, Zeffy and Idealist organization accounts, mission statement, comparable charities — checks they are ready to apply in the FFC client portal, and, once FFC has built their site, sets up their own editing environment (GitHub account with MFA, accepting the repository invitation, Claude Desktop connected to GitHub). Use this whenever someone mentions applying to Free For Charity, FFC prerequisites or requirements, "Phase 0", what they need before applying, setting up their accounts or authenticator apps, getting access to their charity website, a GitHub invitation from FreeForCharity, or connecting Claude to their site — even if they never say "onboarding".
+description: Personal onboarding coach for Free For Charity (FFC). Walks a charity founder or volunteer through every prerequisite for the FFC application — phone and computer requirements, Google and Microsoft Authenticator, password manager, Teams, personal GitHub account (set up step by step, with two-factor authentication and the maintainer username for the application), LinkedIn/Facebook/Canva/Candid/Idealist/Taproot accounts, the organization's recoverable Gmail or Outlook.com address for its email track, the organization's LinkedIn and Facebook Pages, Zeffy and Idealist organization accounts, mission statement, comparable charities — checks they are ready to apply in the FFC client portal, and, once FFC has built their site, sets up their own editing environment (checking their GitHub account, accepting the repository invitation, Claude Desktop connected to GitHub). Use this whenever someone mentions applying to Free For Charity, FFC prerequisites or requirements, "Phase 0", what they need before applying, setting up their accounts or authenticator apps, getting access to their charity website, a GitHub invitation from FreeForCharity, or connecting Claude to their site — even if they never say "onboarding".
 ---
 
 # FFC Getting Started
@@ -90,6 +90,11 @@ authenticator before they're used). Follow that order.
 For each item: say what it is in one sentence, why it helps *them*, link the FFC
 guide for it, and ask them to tell you when it's done. Celebrate progress; this is a
 long list and momentum matters.
+
+**GitHub is required**, and many applicants have never used it. Walk them through
+"Setting up GitHub, step by step" in that file, one step at a time, so they finish
+with two-factor authentication on and their exact username ready for the
+application.
 
 Two items are FFC's **readiness litmus test**: the organization **LinkedIn Page** and
 **Facebook Page**, each created by the applicant from their own personal account,

@@ -18,11 +18,12 @@ path, done together.
 
 ## Steps, in order
 
-### 1. GitHub account with MFA
-Their own free account, in their real name, using an email they actually check
-(the invitation arrives there). Turn on two-factor authentication with an
-authenticator app. Guides: `github-account`, `multi-factor-authentication`.
-Have them note their **username** exactly.
+### 1. Check their GitHub account
+They made it during the prerequisites ("Setting up GitHub, step by step" in
+`prerequisites-checklist.md`). Confirm they can sign in, two-factor authentication
+is on, and the username matches the one on their application. If they never made
+one, walk them through that section now. Guides: `github-account`,
+`multi-factor-authentication`.
 
 ### 2. Ask FFC for access
 FFC must add them to the charity's repository as a **writer**. Help them send
