@@ -88,7 +88,7 @@ that are clearly moving forward.
 3. **Website built and validated** on a free preview address like
    `https://freeforcharity.github.io/FFC-EX-yourcharity/` — no custom domain yet.
    You'll be added to its GitHub repository and asked to review and approve the
-   content. (See `site-owner-setup.md`.)
+   content. (The **set-up-site-editing** skill covers this.)
 4. **Domain** — only now does FFC register or transfer your domain in Cloudflare
    and point it at your validated site. **Email** (Microsoft 365 by default) comes
    after the domain, and is for recognized 501(c)(3)s.

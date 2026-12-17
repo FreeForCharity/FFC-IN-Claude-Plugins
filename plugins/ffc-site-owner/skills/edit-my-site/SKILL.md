@@ -18,7 +18,7 @@ so never publish without it.
 
 1. **Check you can reach their repository.** You need the GitHub connector. If you
    don't have GitHub tools, or can't see their repository, stop and use the
-   **ffc-getting-started** skill (Part C) to set it up — don't try workarounds.
+   **set-up-site-editing** skill to set it up — don't try workarounds.
 2. **Know which repository.** FFC charity sites live at
    `github.com/FreeForCharity/FFC-EX-<their-domain>`. Ask if you're not sure; if
    they have access to more than one, confirm which.

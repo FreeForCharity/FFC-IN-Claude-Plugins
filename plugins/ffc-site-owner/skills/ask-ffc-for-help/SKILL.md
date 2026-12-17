@@ -15,6 +15,8 @@ that message for them.
 **Owner can usually do it (offer to help directly):** wording, photos, contact info,
 team members, posts, events — via the **edit-my-site** and **post-an-update** skills.
 Personal account setup and the prerequisites — via **ffc-getting-started**.
+Accepting a GitHub invitation and connecting Claude to their site — via
+**set-up-site-editing**.
 
 **FFC needs to do it:**
 - GitHub repository invitation missing, expired, or for the wrong username

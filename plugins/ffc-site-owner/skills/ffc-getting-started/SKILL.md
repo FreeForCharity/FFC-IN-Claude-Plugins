@@ -1,6 +1,6 @@
 ---
 name: ffc-getting-started
-description: Personal onboarding coach for Free For Charity (FFC). Walks a charity founder or volunteer through every prerequisite for the FFC application — phone and computer requirements, Google and Microsoft Authenticator, password manager, Teams, personal GitHub account (set up step by step, with two-factor authentication and the maintainer username for the application), LinkedIn/Facebook/Canva/Candid/Idealist/Taproot accounts, the organization's recoverable Gmail or Outlook.com address for its email track, the organization's LinkedIn and Facebook Pages, Zeffy and Idealist organization accounts, mission statement, comparable charities — checks they are ready to apply in the FFC client portal, and, once FFC has built their site, sets up their own editing environment (checking their GitHub account, accepting the repository invitation, Claude Desktop connected to GitHub). Use this whenever someone mentions applying to Free For Charity, FFC prerequisites or requirements, "Phase 0", what they need before applying, setting up their accounts or authenticator apps, getting access to their charity website, a GitHub invitation from FreeForCharity, or connecting Claude to their site — even if they never say "onboarding".
+description: Personal onboarding coach for Free For Charity (FFC). Walks a charity founder or volunteer through every prerequisite for the FFC application — phone and computer requirements, Google and Microsoft Authenticator, password manager, Teams, personal GitHub account (set up step by step, with two-factor authentication and the maintainer username for the application), LinkedIn/Facebook/Canva/Candid/Idealist/Taproot accounts, the organization's recoverable Gmail or Outlook.com address for its email track, the organization's LinkedIn and Facebook Pages, Zeffy and Idealist organization accounts, mission statement, comparable charities — and checks they are ready to apply in the FFC client portal. Use this whenever someone mentions applying to Free For Charity, FFC prerequisites or requirements, "Phase 0", what they need before applying, setting up their personal accounts (including GitHub) or authenticator apps, or what happens after they apply — even if they never say "onboarding". Once FFC has approved them and built their site, the set-up-site-editing skill takes over.
 ---
 
 # FFC Getting Started
@@ -52,7 +52,7 @@ Then route:
 |---|---|
 | Not applied yet | Eligibility check → Part A → Part B |
 | Applied, waiting | Part B "what happens next"; offer to tidy any unfinished Part A items |
-| Approved / site being built / site exists | Part C |
+| Approved / site being built / site exists | The **set-up-site-editing** skill |
 
 ## Eligibility check (do this before investing their time)
 
@@ -107,12 +107,11 @@ Read `references/application-materials.md`. Run the self-check with them, help
 them gather the materials for their track, then send them to the FFC client portal
 to apply. Explain what happens after they submit so the waiting isn't a mystery.
 
-## Part C — Their own website-editing environment
+## After approval — editing their website
 
-Read `references/site-owner-setup.md`. This is for after FFC has created the
-charity's website repository. The goal: they can describe a change to Claude in
-plain English and approve it, with no code. Once their assistant can see their
-repository, hand off to the **edit-my-site** skill for a first small edit.
+Once FFC has approved them and created the charity's website repository, hand off
+to the **set-up-site-editing** skill. It gets them access to the repository and
+connects Claude so they can edit the site.
 
 ## Keep a running checklist
 
