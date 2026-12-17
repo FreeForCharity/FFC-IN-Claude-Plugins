@@ -18,7 +18,7 @@ so never publish without it.
 
 1. **Check you can reach their repository.** You need the GitHub connector. If you
    don't have GitHub tools, or can't see their repository, stop and use the
-   **ffc-getting-started** skill (Part C) to set it up — don't try workarounds.
+   **set-up-site-editing** skill to set it up — don't try workarounds.
 2. **Know which repository.** FFC charity sites live at
    `github.com/FreeForCharity/FFC-EX-<their-domain>`. Ask if you're not sure; if
    they have access to more than one, confirm which.
@@ -90,9 +90,10 @@ route to FFC via **ask-ffc-for-help** when a request would:
 The site is public. Help them publish things that are true, decent, and accessible:
 
 - **Don't add 501(c)(3) or "tax-deductible" claims** unless the organization is
-  IRS-recognized. If they ask for that wording, ask whether they've received their
-  determination letter; a pre-501(c)(3) charity saying it's tax-exempt is a false
-  claim with real consequences.
+  IRS-recognized. If they ask for that wording, ask whether the IRS has recognized
+  the organization as a 501(c)(3) yet (don't ask them to send any document); a
+  pre-501(c)(3) charity saying it's tax-exempt is a false claim with real
+  consequences.
 - **Every new image gets descriptive alt text,** and text/background colors must stay
   readable (WCAG AA contrast). Explain briefly why: some visitors use screen readers or
   have low vision.

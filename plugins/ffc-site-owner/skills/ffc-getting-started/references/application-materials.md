@@ -18,11 +18,20 @@ FFC creates one later as the work order to build the website.
 - Your organization's **Facebook Page** and **LinkedIn Page** URLs (required)
 - A **Terms of Service certification** (https://ffcadmin.org/terms-of-service/,
   Section 18)
-- A **US-based attestation**
+- A **US-based attestation** — submit the form yourself, from the US, on a US
+  internet connection with **any VPN switched off**. FFC's fraud screening holds
+  applications from outside the US or behind a VPN.
 - Questions about how you use **AI**
-- **Board contacts** — President/Chair, Secretary, Treasurer (optionally Vice
-  Chair, Member-at-Large). Pre-501(c)(3): your **planned** board.
+- **Officers** — President/Chair, Secretary, Treasurer (optionally Vice Chair,
+  Member-at-Large), each with their **LinkedIn profile, own phone, and own email**.
+  Pre-501(c)(3): your **planned** board. You, as the applicant, give consent for
+  them to be listed; FFC doesn't ask each board member separately, because serving
+  on the board and being added to the form implies it.
 - **Primary and technical contacts**, with time zone and best contact hours
+- The **GitHub username of the person who will maintain the website**. FFC's
+  invitation to the website's repository expires after 7 days, so have it ready.
+- A **full mailing address** you're comfortable being public (a registered agent
+  service's address if you don't have one)
 - (501(c)(3) track) your **Candid Public Profile and Full Profile links**
 
 The details you enter are used to build your website's footer automatically, so get
@@ -36,19 +45,23 @@ these before starting the form, ideally scanned into your cloud storage.
 **Both tracks**
 - EIN (Employer Identification Number)
 - Your personal LinkedIn profile URL
-- Board members: names, titles, contact info, personal LinkedIn URLs, short bios
+- Officers: names, titles, LinkedIn URLs, their own phone and email, short bios
+- The website maintainer's GitHub username
 - Organization Facebook and LinkedIn Page URLs
+- The organization's recoverable Gmail or Outlook.com address (for your email track)
 - Mission statement
 - List of programs and services
-- Current operating budget
 - Current website URL and social links (if any)
 - High-resolution logo files; brand guidelines (if any)
 
+FFC asks for **no financial information** — no Form 990, financial statements,
+budget, or annual report.
+
 **501(c)(3) track only**
-- IRS 501(c)(3) determination letter
-- Most recent Form 990
-- Financial statements (past 2 years)
-- Annual report and strategic plan (if available)
+- Your organization's **Zeffy** (donations) and **Idealist** (volunteers) accounts
+
+**Fiscally sponsored projects and chapters**
+- Your fiscal sponsor applies to FFC as well, alongside your application
 
 **Pre-501(c)(3) track instead**
 - Articles of incorporation / state nonprofit formation documents (if filed)
@@ -65,15 +78,17 @@ that are clearly moving forward.
 1. **Charity application approved.** FFC runs its validation checks: Candid status,
    your LinkedIn and Facebook Pages, board members' LinkedIn profiles, and more. On
    the 501(c)(3) track this includes a **Candid Gold seal** (Bronze → Silver → Gold;
-   Gold needs your latest Form 990, and FFC also asks for your board roster and IRS
-   letter on your Candid profile). Pre-501(c)(3) organizations defer the Candid
-   steps until recognized.
+   Candid's own requirements for Gold include your latest Form 990, which you give
+   to Candid, not FFC; FFC also asks for your board roster on your Candid profile).
+   FFC confirms IRS status itself by looking you up by EIN, in the IRS's database and
+   on donor-research sites such as Candid, so you don't send an IRS letter.
+   Pre-501(c)(3) organizations defer the Candid steps until recognized.
 2. **Website application approved** — a separate order in the same portal, which
    requires Gate 1.
 3. **Website built and validated** on a free preview address like
    `https://freeforcharity.github.io/FFC-EX-yourcharity/` — no custom domain yet.
    You'll be added to its GitHub repository and asked to review and approve the
-   content. (See `site-owner-setup.md`.)
+   content. (The **set-up-site-editing** skill covers this.)
 4. **Domain** — only now does FFC register or transfer your domain in Cloudflare
    and point it at your validated site. **Email** (Microsoft 365 by default) comes
    after the domain, and is for recognized 501(c)(3)s.
