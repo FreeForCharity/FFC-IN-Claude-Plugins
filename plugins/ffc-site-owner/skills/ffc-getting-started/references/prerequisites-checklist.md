@@ -15,6 +15,7 @@ Guide links are `https://ffcadmin.org/guides/<slug>/`.
 - Group E — Skills, AI & time
 - Group F — Organization basics
 - Group G — Governance & agreement
+- Group H — Donations & volunteers (Zeffy and Idealist)
 - The organization Pages (the litmus test)
 - Self-check (copy this for progress tracking)
 
@@ -68,6 +69,18 @@ software and gives you the channel FFC uses to help you live.
   iCloud or Gmail).
 - A **secondary recovery email** or a trusted backup person's address, so a lost
   phone never means permanent lockout.
+- **The organization's starting email address**, matched to its email track. Before
+  FFC can sign the charity up for Google Workspace or Microsoft 365, it needs a
+  free address that serves as the organization's central address until then, and
+  as a recovery address afterwards:
+  - **Google Workspace track** → a **Gmail** address
+  - **Microsoft 365 track** → an **Outlook.com** address
+
+  They need only the one for their track, not both. It must be **recoverable**: add
+  a recovery phone number and recovery email that belong to the accountable people
+  (Group G), and keep the password and recovery codes in the password manager.
+  Why it helps them: if a login is ever lost, this address is how the charity's
+  accounts get recovered.
 
 ## Group D — Your personal accounts
 
@@ -76,11 +89,11 @@ organization's presence is built on top of these later.
 
 | Account | Notes | Guide |
 |---|---|---|
-| GitHub | Real-name username (e.g. `JaneSmith`). This is how you'll edit and approve changes to your website. Add your charity email to it later — never a separate "charity" login. | `github-account` |
+| GitHub | Real-name username (e.g. `JaneSmith`). This is how you'll edit and approve changes to your website. The application asks for the website maintainer's username. Add your charity email to it later — never a separate "charity" login. | `github-account` |
 | LinkedIn (personal) | Real name, photo, headline. Needed to create the organization's Page. **Every board / planned-board member needs one too.** | `linkedin` |
 | Facebook (personal) | Real name. Needed to create the organization's Page. Never a fake "charity person" account — Facebook removes those. | `facebook` |
 | Canva | You'll join the charity's Canva team later. | `canva` |
-| Idealist | Experience it as a volunteer first. (VolunteerMatch is now part of Idealist.) | `idealist` |
+| Idealist | Experience it as a volunteer first; the organization's Idealist account comes in Group H. (VolunteerMatch is now part of Idealist.) | `idealist` |
 | Candid | The nonprofit registry; use it to find comparable charities (Group F). | `candid` |
 | Taproot | Skills-based / pro-bono volunteering marketplace. | `taproot` |
 
@@ -110,8 +123,10 @@ organization's presence is built on top of these later.
 - **Public organization phone number** — a free Google Voice number works well
   (guide: `google-voice`); a personal cell is fine if they're comfortable being
   publicly contacted.
-- **US mailing address you accept will be public** — a PO box or home address is
-  fine, but it will be associated with the nonprofit publicly.
+- **A full US mailing address you're comfortable being public** — it will be
+  associated with the nonprofit publicly. If the founder doesn't have an address
+  they're comfortable making public, they should get one from a **registered agent
+  service** before founding the charity.
 
 ## Group G — Governance & agreement
 
@@ -121,6 +136,18 @@ organization's presence is built on top of these later.
   https://ffcadmin.org/terms-of-service/ — this includes the **full-stack
   commitment** (use the whole FFC stack, not pick-and-choose), conflict-of-interest
   and data-handling terms, using AI responsibly, and **crediting FFC**.
+- **Fiscally sponsored?** The fiscal sponsor must apply to FFC too, alongside the
+  project or chapter.
+
+## Group H — Donations & volunteers (Zeffy and Idealist)
+
+- **501(c)(3) track — required.** Set up the organization's **Zeffy** account for
+  donations (guide: `zeffy-organization`) and its **Idealist** organization account
+  for volunteers (guide: `idealist-organization`).
+- **Pre-501(c)(3) track.** These platforms don't let an organization fully create an
+  account before IRS recognition, so don't push them to. Do encourage them to
+  **identify where donations and volunteers will come from** now (for example,
+  that they'll use Zeffy and Idealist once recognized), so they're ready.
 
 ## The organization Pages (the litmus test — required before applying)
 
@@ -152,6 +179,7 @@ Baseline
 - [ ] Google Drive or OneDrive, and I can scan documents
 - [ ] Calendar app and documents app
 - [ ] Secondary recovery email / backup contact
+- [ ] Organization's recoverable Gmail (Google Workspace track) or Outlook.com (Microsoft 365 track) address
 - [ ] Willing to use AI tools (Gemini or Copilot to start, then Claude)
 - [ ] Passkeys enabled where offered
 - [ ] Dedicated time set aside
@@ -177,14 +205,21 @@ Organization basics
 - [ ] Mission statement drafted
 - [ ] Three comparable charities identified
 - [ ] Public phone number
-- [ ] US mailing address I accept will be public
+- [ ] Full US mailing address I'm comfortable being public (or a registered agent's)
+- [ ] Website maintainer's GitHub username ready for the application
 
 Organization Pages
 - [ ] LinkedIn Page, with a backup admin
 - [ ] Facebook Page, with a backup admin
 
+Donations & volunteers
+- [ ] 501(c)(3): Zeffy and Idealist organization accounts set up
+- [ ] Pre-501(c)(3): donation and volunteer sources identified
+
 Governance & eligibility
-- [ ] US-based, and a US person in the US will submit the application
+- [ ] US-based, and a lawful US resident in the US will submit the application
+- [ ] Revenue under $1 million, and no federal grant funding
+- [ ] If fiscally sponsored, the fiscal sponsor is applying too
 - [ ] Will apply from a US internet connection with any VPN switched off
 - [ ] At least two accountable people
 - [ ] Read and accepted the FFC Terms of Service (full-stack commitment, credit FFC)
