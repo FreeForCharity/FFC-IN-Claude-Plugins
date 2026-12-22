@@ -23,6 +23,9 @@ Stop if any of these is not true:
 - [ ] The new host is ready to answer for this domain: the custom domain is set, or you have checked
       exactly how and when it gets set. **A file or setting that is missing is the most repeated cause of
       an outage.** A tool that skips it with a warning will still move DNS.
+- [ ] **No other site or account already holds this domain** at the new host. Many hosts let only one project
+      use a name, and an old test page in someone's personal account is enough to block yours. Try the name
+      there first, or ask the host.
 - [ ] Every approval and every person needed for the **last** step is available now. A gap between "DNS
       moved" and "new host accepts the domain" is an outage.
 - [ ] You know who controls the DNS zone and can change it back.
@@ -53,7 +56,9 @@ host. Check mail and the website. Then move the website.
 
 1. Say what will change, what visitors may see, and who does each step. Certificate warnings for up to an
    hour can be normal.
-2. Change the website records only: the root domain and `www`. Enter all addresses for one name together.
+2. Change the website records only: the root domain and `www`. Enter all addresses for one name together,
+   and remove what is left of the old ones. A forgotten IPv6 (AAAA) record sends some visitors to the old
+   host.
 3. **Finish straight away:** make the new host accept the domain. Don't leave between the two.
 4. Wait for the certificate, then turn on the setting that forces HTTPS.
 5. Do one domain fully before you start the next, or run a small batch in which every item was ready before
@@ -76,7 +81,7 @@ If something looks wrong, check in this order:
 
 | What you see | Likely cause |
 |---|---|
-| The new host's own 404 page | It does not know the domain yet. Bind it |
+| The new host's own 404 page | It does not know the domain yet, or another account holds it. Bind it |
 | A certificate warning | The certificate is still being issued, or covers only one of the two names |
 | A bare page with no styles | The certificate is not ready, or the site was built for a sub-folder address |
 | The old site | Cached DNS, or one nameserver or address record still points at the old host |
@@ -89,5 +94,9 @@ Decide before you start what would make you go back, such as donations failing o
 undoes **everything** you changed: the DNS records, the new host's domain setting, and any file that sets
 the domain. Keep the old site running until the owner has agreed that the new one is right, and delete
 nothing on the day of the cutover.
+
+**Clearing up a test address:** when you stop using a name such as `staging.example.org`, delete its DNS
+record first, and only then remove the name at the host. In the other order, anyone with an account there
+may be able to claim it. If the host can verify that you own the domain, set that up and leave it on.
 
 When it is done, use **capture-cutover-lessons** before you start the next domain.
