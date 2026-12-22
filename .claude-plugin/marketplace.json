@@ -8,6 +8,12 @@
       "source": "./plugins/ffc-site-owner",
       "description": "Application prerequisites, environment setup, and no-code website editing for FFC charity site owners.",
       "category": "productivity"
+    },
+    {
+      "name": "site-cutover",
+      "source": "./plugins/site-cutover",
+      "description": "Move websites off an old host safely: plan the shutdown, review the copy, cut over DNS, and capture the lessons. For any organization, host or DNS provider.",
+      "category": "productivity"
     }
   ]
 }
