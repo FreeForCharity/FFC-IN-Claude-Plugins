@@ -8,10 +8,13 @@ in `FFC-IN-ffcadmin.org`).
 
 - `.claude-plugin/marketplace.json` — the marketplace (`free-for-charity`)
 - `plugins/ffc-site-owner/` — public plugin for charity applicants and site owners (skills only)
+- `plugins/site-cutover/` — public plugin for any organization moving websites off an old host (skills only)
 
-The site-owner plugin must stay **skills-only**: no `bin/`, hooks, agents, or local MCP servers.
+Both plugins must stay **skills-only**: no `bin/`, hooks, agents, or local MCP servers.
 Claude Desktop and claude.ai chat ignore or reject those, and site owners use those apps.
 FFC admin tooling belongs in a separate **private** repo, never here, because everything in this repo is public.
+`site-cutover` is general guidance, not FFC admin tooling: no FFC workflow numbers, hosts, server addresses, accounts,
+prices, or names of charities or people, in its files or in its pull requests.
 
 ## Sources of truth
 
@@ -23,6 +26,7 @@ The skills restate FFC policy; they don't define it. When they disagree, the sou
 | Guide links (`ffcadmin.org/guides/<slug>/`) | `FFC-IN-ffcadmin.org/src/data/setup-guides.ts` |
 | Site-owner edit flow | `FFC-IN-ffcadmin.org/src/app/site-owner/` and `docs/site-owner-repo-config.md` |
 | Charity site conventions | The template's `AGENTS.md` (`FFC-IN-Footer_Only_Template`, `FFC-IN-FFC_Single_Page_Template`) |
+| Moving sites and DNS (`site-cutover`) | `FFC-Cloudflare-Automation/docs/lessons-ledger.md` and its `host-shutdown` skill. New lessons go there first; only the general form comes here |
 
 ## Rules
 
