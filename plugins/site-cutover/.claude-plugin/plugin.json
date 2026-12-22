@@ -1,7 +1,7 @@
 {
   "name": "site-cutover",
   "displayName": "Site Cutover – Move Websites Off an Old Host",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Move websites off an old host without losing pages, mail or donations: plan the shutdown, review the copy, change DNS in a safe order, and write down what each move taught you.",
   "author": {
     "name": "Free For Charity",

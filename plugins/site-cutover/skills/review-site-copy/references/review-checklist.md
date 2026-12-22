@@ -32,7 +32,11 @@ A round is the whole list, on the published preview, beside the live site, at de
       somewhere a person reads. Check where the **old** form's answers went, too.
 - [ ] Donations open the right form at the right organization, and a security setting does not block the
       payment step.
-- [ ] Every phone and email link goes where its text says.
+- [ ] Every phone and email link goes where its text says, and every outside link still leads to what it
+      names. Old links may now open a parked page or something worse.
+- [ ] Where a choice changes what the page shows, such as a size or a month, every choice shows its price
+      or its content. A copy often keeps only the first one.
+- [ ] Search gives the same pages as on the original. Try about fifteen words, and one that finds nothing.
 - [ ] Only one cookie banner shows, and both of its buttons can be pressed on a phone.
 
 ## Pages you added
