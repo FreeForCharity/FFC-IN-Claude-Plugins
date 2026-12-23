@@ -30,7 +30,15 @@ Stop if any of these is not true:
       moved" and "new host accepts the domain" is an outage.
 - [ ] You know who controls the DNS zone and can change it back.
 - [ ] You have a full copy of today's records, taken from the live nameservers.
-- [ ] You know where mail goes, and those records are not part of this change.
+- [ ] You know where mail goes, and those records are not part of this change. If there is no MX record, or
+      it names the website's own domain, mail follows the website and stops when it moves. Move the mail
+      first.
+- [ ] **No other name follows the website by accident.** List every record that is an alias (CNAME) of the
+      root domain or `www`, such as `mail`, `webmail` or `shop`. Each one moves with the site. Ask which
+      server name people typed into their mail program, and give a used name its own record first.
+- [ ] You know whether the old site sends a `Strict-Transport-Security` header. Browsers that have seen it
+      don't let visitors past a certificate warning, so until the new certificate arrives they are locked
+      out. Turn it off well ahead if you can, and pick a quiet hour.
 - [ ] Domain ownership checks, forms, donation provider settings and analytics are ready for the final
       address.
 - [ ] Time-to-live values were lowered at least a day before, if the provider allows it.
@@ -45,7 +53,8 @@ host. Check mail and the website. Then move the website.
    come up empty while reporting success.
 2. **Compare each name against both sets of nameservers** before you switch. Look hardest at MX, SPF, DKIM,
    DMARC and other TXT records. Long values get cut and quotes get lost on import.
-3. A name has **one** SPF record. If you change it, remove the old one in the same step.
+3. A name has **one** SPF record. If you change it, remove the old one in the same step. Turning on a
+   provider's mail forwarding often adds a second one; merge the two.
 4. **Replace every nameserver** at the registrar, not only the ones you recognise. Turn off DNSSEC at the
    old provider first if it is on, and wait for that to clear.
 5. **Read the nameservers back from the registry.** A tool that says "updated" may only have changed its
@@ -70,7 +79,8 @@ Look at the live addresses. A green run or a "success" message is not proof.
 
 - [ ] All four of these end at one address with a valid certificate: `http://` and `https://`, with and
       without `www`.
-- [ ] The nameservers the registry lists give the new answer.
+- [ ] The nameservers the registry lists give the new answer, and **only** the new host's addresses. One old
+      address left beside them sends some visitors to the old site while every check on the new one passes.
 - [ ] The home page **and** an inner page load with their pictures, styles and scripts.
 - [ ] Old addresses redirect. Test a deep one, not only the home page.
 - [ ] Mail records are unchanged. Ask the owner to send and receive one message.

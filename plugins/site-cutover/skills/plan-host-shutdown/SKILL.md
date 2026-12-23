@@ -53,6 +53,10 @@ Then for each site:
 | Mail only | Move the mail, then the DNS |
 | Nobody wants it | A backup and the owner's written yes to retire it |
 
+Before you use any tool that "sets up" a new site or adds a domain to an account, read what it does to
+DNS. Some point the live domain at the new, empty site, or replace the old records with their own, in
+their first step. For a domain that has a live website, set up the copy on a preview address instead.
+
 Prove the whole path on **one simple site, end to end**, before you start the rest. When a second site
 needs the same manual repair, fix the tool or template instead of the site, then check the sites you
 already did.
