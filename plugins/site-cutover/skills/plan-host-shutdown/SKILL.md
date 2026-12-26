@@ -12,6 +12,11 @@ nothing is cancelled or deleted.
 You advise and prepare. The person decides. Ask for a clear yes before each step that cancels, deletes,
 spends money, or changes live DNS, one step at a time. A yes to one is not a yes to the next.
 
+**A live domain means the site is in use.** If the domain's DNS answers, treat its site on the old host as
+in use until its new home is proven. An error page, no traffic, a note in a spreadsheet or an address that
+isn't the host's does not prove a site unused. If a proxy such as Cloudflare hides the host and you can't
+tell where the site runs, it is in use: don't delete it.
+
 ## 1. Inventory before you copy anything
 
 Make one table for the whole host before any site is rebuilt. Use
@@ -34,14 +39,33 @@ Then for each site:
   moved to an outside service, or a reason to keep a real host for that site.
 - **Is it hosted here, or only listed here?** A management dashboard often shows sites that live
   elsewhere. Those still lose their updates, uptime checks and backups when it is cancelled.
-- **Does anyone use it?** Traffic in the last month tells a live site from a forgotten folder. A
-  forgotten folder needs a backup, not a move.
+- **Is it in use?** Traffic in the last month proves that it is. No traffic proves nothing while the domain
+  is live. Only a folder whose domain is proven to load from somewhere else, or that has no domain, needs a
+  backup and not a move.
 - **Is it all the same page?** A coming-soon or maintenance screen can hide a finished site. List the
   pages through the site's own admin before you believe there is nothing there.
 - **Has the owner got other plans?** Ask whether someone else is already building a new site, and read
   recent messages from them before you decide what their site should be.
 - **Was the account hacked?** On shared hosting, treat every site on that account as exposed. Copy real
   content from a list of known pages, not everything on the disk.
+
+### When Cloudflare or another proxy hides the host
+
+Public DNS then shows the proxy's address, which says nothing about where the site runs. Find out like this:
+
+1. **Whose proxy account is it?** If it is yours, open the DNS records there. They hold the real address even
+   when the proxy is on. Look for redirect and routing rules too.
+2. **If it is someone else's**, use the old host's own log. Open a made-up address on the live domain, such as
+   `/check-` and a few random letters, then look for it in the site's access log in the host's control panel.
+   If it is there, the domain is served from this host. If it is not, that proves nothing by itself, because
+   a cache, a firewall or a slow log can hide it.
+3. **Ask the owner** for a DNS export or a picture of the records. That settles it.
+4. **Look for the new home, not for the absence of the old one.** Name the host that serves the site now, from
+   its response headers, its control panel or its owner. A copy on the old host that looks the same as the
+   live site proves nothing either way.
+
+**If you still can't tell, the site is in use.** Keep it, say which question is open and who can answer it,
+and leave it out of every delete request.
 
 ## 2. Sort the sites
 
@@ -88,11 +112,16 @@ certificates.
 
 1. **List the host again.** Sites added after the first inventory have no backup.
 2. For each site about to be deleted, show one page of proof: what the domain's DNS says now, who serves
-   it, page and media counts compared, where its mail goes, and the backup's date against the site's last
-   change.
+   it and how that was proven, what visitors see there today and where it will load from afterward, page and
+   media counts compared, where its mail goes, and the backup's date against the site's last change. If a
+   list or note disagrees with what you see, stop and settle it first.
 3. Agree how long the old copy stays as a way back. Not the same day, unless the owner says so.
-4. Get the yes for that site. Then cancel or delete.
-5. Search every DNS zone for the old server's address. SPF records are the ones people forget.
+4. Get the yes for that site. The request names every domain; "the old sites" is not something anyone can
+   check. Then cancel or delete.
+5. Open every domain that was ever on the host, with and without `www`, over https: right after a delete, a
+   plan change or a server move, and again two days later. A plan change can give sites a new address, and a
+   domain whose DNS someone else holds keeps the old one.
+6. Search every DNS zone for the old server's address. SPF records are the ones people forget.
 
 To check a copy, use **review-site-copy**. To move the domain, use **cut-over-dns**. After each move, use
 **capture-cutover-lessons** before you start the next.

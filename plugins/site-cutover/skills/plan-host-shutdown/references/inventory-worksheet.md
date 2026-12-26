@@ -14,7 +14,7 @@ cell empty: an unknown is a task, an empty cell is forgotten.
 | Mail provider (MX) | DNS lookup, then check that the mail server's name still resolves |
 | Mailboxes and forwarding in use | Ask the owner. This does not show in DNS |
 | Subdomains | DNS export, control panel, and public certificate logs |
-| What serves the site | Look at the live pages and response headers |
+| What serves the site, and how that was proven | Look at the live pages and response headers. If a proxy hides the host, follow the steps in the skill. Can't tell means it is in use |
 | Works today? | Open it. Note failing pages and since when |
 | Features that need a server | Forms, search, shop, members, calendar, scheduled jobs |
 | How it takes donations or payments | Provider, form address, and whether the form is in test mode |
