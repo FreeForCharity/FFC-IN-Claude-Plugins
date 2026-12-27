@@ -60,6 +60,9 @@ host. Check mail and the website. Then move the website.
 5. **Read the nameservers back from the registry.** A tool that says "updated" may only have changed its
    own record.
 6. Leave the old provider's records complete. They are your way back.
+7. **Once the website has moved, correct its address at the old provider too**, or ask whoever holds that
+   account to. Some systems, the new host's own check among them, can go on asking the old nameservers for a
+   day or more, and there they still get the old host.
 
 ## 3. The cutover
 
@@ -69,7 +72,9 @@ host. Check mail and the website. Then move the website.
    and remove what is left of the old ones. A forgotten IPv6 (AAAA) record sends some visitors to the old
    host.
 3. **Finish straight away:** make the new host accept the domain. Don't leave between the two.
-4. Wait for the certificate, then turn on the setting that forces HTTPS.
+4. Wait for the certificate, then turn on the setting that forces HTTPS. If it is slow, open the `https://`
+   address yourself and use the host's own "check again" button before you remove and add the domain again.
+   HTTPS can work while the settings page still shows a warning.
 5. Do one domain fully before you start the next, or run a small batch in which every item was ready before
    the first change.
 
@@ -94,6 +99,7 @@ If something looks wrong, check in this order:
 | The new host's own 404 page | It does not know the domain yet, or another account holds it. Bind it |
 | A certificate warning | The certificate is still being issued, or covers only one of the two names |
 | A bare page with no styles | The certificate is not ready, or the site was built for a sub-folder address |
+| The new host says the DNS is wrong, but every public resolver is right | Its check may still be asking the old nameservers. Ask those directly, correct the address there, then have it check again |
 | The old site | Cached DNS, or one nameserver or address record still points at the old host |
 | Works for you, not for others | DNS is still spreading. Ask several public resolvers |
 | Mail stopped | An MX, SPF or forwarding record did not move, or an MX points at the website |
