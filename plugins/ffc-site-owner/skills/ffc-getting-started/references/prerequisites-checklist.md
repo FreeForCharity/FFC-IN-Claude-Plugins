@@ -242,7 +242,7 @@ Donations & volunteers
 
 Governance & eligibility
 - [ ] US-based, and a lawful US resident in the US will submit the application
-- [ ] Revenue under $1 million, and no federal grant funding
+- [ ] Revenue under $1 million, and not primarily funded by federal grants
 - [ ] If fiscally sponsored, the fiscal sponsor is applying too
 - [ ] Will apply from a US internet connection with any VPN switched off
 - [ ] At least two accountable people

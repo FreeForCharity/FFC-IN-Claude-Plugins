@@ -70,7 +70,9 @@ US isn't eligible: FFC only supports US-based charities.
   them to switch any VPN off before they open the form
 - An active **501(c)(3)**, or genuinely working toward one (pre-501(c)(3) track)
 - **Annual revenue under $1 million**
-- **No federal grant funding**
+- **Not primarily funded by federal grants** — having some federal grant funding is
+  fine, but an organization that gets most of its funding from federal grants or
+  contracts is not eligible
 - (501(c)(3) track) a **Candid (GuideStar) Gold seal** is required before service —
   not needed to start, but tell them early so it isn't a surprise
 
